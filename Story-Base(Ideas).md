@@ -8,7 +8,7 @@ Ideas: One ending where you choose the strength fully and sacrifice six others i
 One ending where you sacrifice the strength of the pact given to you, but keep your own will.
 > Possible 12 different colors with the Zodiac symbols? 
 
-> Maybe Zodiac Signs? Maybe Elemental Bases(Air, Water, Earth, Fire)?
+> Maybe Zodiac Signs? Maybe Elemental Bases(💨 Air, 🌊 Water, 🍀 Earth, 🔥 Fire)?
 
 > Totems, abilities, and people tied to the warlock.
 
