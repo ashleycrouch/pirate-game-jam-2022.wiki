@@ -7,3 +7,4 @@ Welcome to the pirate-game-jam-2022 wiki!
 ## Map of Content
 - [[Game Design Document]]
 - [[Item References(Images only)]]
+- [[Story Base(Ideas)]]
