@@ -5,4 +5,5 @@ Welcome to the pirate-game-jam-2022 wiki!
 ![Jam](https://develop.games/assets/images/gamedev_splash.png)
 
 ## Map of Content
-[Game Design Document](./Game Design Document.md)
+- [[Game Design Document]]
+- [[Item References(Images only)]]
