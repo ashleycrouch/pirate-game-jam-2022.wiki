@@ -1,12 +1,19 @@
 # Title Page
 ## Game Name
 ## Tag Line
-## Team
+## Team 
+>![KAPOW! Kat Games](https://cdn.discordapp.com/icons/984091007236845608/2dab67cd8c3809c7b3816e22e547ba15.webp?size=16) **`KAPOW! Kat Games`**
+
 ## Date of last update
+>**`2022-06-17`**
+
 # Game Overview
 ## Game Concept
 ## Target Audience
 ## Genre(s)
+- Puzzle Game
+- 
+
 ## Game Flow Summary – How does the player move through the game? Include both the
 interface and the game itself
 ## Look and Feel – What is the basic look and feel of the game? What is the visual style?
