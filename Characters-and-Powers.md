@@ -5,14 +5,17 @@
 
 ### NPCs
 Warlock(No Name atm) - The " villain " of the game.
+[Warlock Design Link](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Warlock-Image(Name-unknown))
+
 
 Dog(No Name atm) - Earth element powers tied into a dog form. - can smell through colours?
+[Dog Design Link](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Canine-Dog-Character(No-Name))
 
 Rabbit - Air element tied into rabbit form - can hear through colours?
 
-Dragon - Fire leement tied into rabbit form - can sense heat?
+Dragon - Fire element tied into dragon form - can sense heat?
 
-Snake - Water element (?) - can taste with their tongue?
+Snake - Water element tied into snake form - can taste with their tongue?
 
 ## Powers
 
