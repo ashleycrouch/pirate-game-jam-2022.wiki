@@ -22,3 +22,10 @@ Snake - Water element tied into snake form - can taste with their tongue?
 
 Inspiration from Chinese zodiacs
 Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog, Pig and the thirteenth Cat (that was removed, reminded by Fruits Basket)
+
+Do we have movement related powers? Like being able to fit through areas?
+Can the Ox charge through things?
+Can the goat / rabbit jump high?
+Can the dog and pig delve into dirt?
+
+Do we have sensory + powers? A way of perceiving plus a power?
