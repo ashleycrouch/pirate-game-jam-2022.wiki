@@ -2,9 +2,10 @@
 
 ## Characters
 ### Main character
+The Player (No name atm) - The " hero " of the game.
 
 ### NPCs
-Warlock(No Name atm) - The " villain " of the game.
+Warlock(Etherial(?) No Name atm) - The " villain " of the game.
 [Warlock Design Link](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Warlock-Image(Name-unknown))
 
 
