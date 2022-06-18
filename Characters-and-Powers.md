@@ -7,6 +7,9 @@
 Warlock(No Name atm) - The " villain " of the game.
 
 Dog(No Name atm) - Earth element powers tied into a dog form.
+Rabbit - Air element tied into rabbit form
+Dragon - Fire leement tied into rabbit form
+Snake - Water element (?)
 
 ## Powers
 
