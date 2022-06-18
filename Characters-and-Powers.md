@@ -6,13 +6,13 @@
 ### NPCs
 Warlock(No Name atm) - The " villain " of the game.
 
-Dog(No Name atm) - Earth element powers tied into a dog form.
+Dog(No Name atm) - Earth element powers tied into a dog form. - can smell through colours?
 
-Rabbit - Air element tied into rabbit form
+Rabbit - Air element tied into rabbit form - can hear through colours?
 
-Dragon - Fire leement tied into rabbit form
+Dragon - Fire leement tied into rabbit form - can sense heat?
 
-Snake - Water element (?)
+Snake - Water element (?) - can taste with their tongue?
 
 ## Powers
 
