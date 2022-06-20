@@ -10,21 +10,27 @@ OR DRAGON
 
 
 ### Enemy NPCs
-Warlock(Etherial(?) No Name atm) - The " villain " of the game.
+Etherial the Warlock - The " villain " of the game.
 [Warlock Design Link](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Warlock-Image(Name-unknown))
 
 
 ### Four ally NPCs
-Dog(No Name atm) - Earth element powers tied into a dog form. - can see scent?
+Dog(No Name atm) - Earth element
+- perceives scent through colours
 [Dog Design Link](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Canine-Dog-Character(No-Name))
 
+Dragon - Fire element
 
-bat - can hear through colours
 
+Bat - Air element
+- perceives sound through colours
 
-Snake - Water element tied into snake form - can taste with their tongue?
+Snake - Water element 
+- perceives taste through colours
 
 ## Powers
-
+Every character has a way to perceive the world and a way to deal with the world
+1. A way to reveal the path.
+2. A way to unlock the path.
 
 
