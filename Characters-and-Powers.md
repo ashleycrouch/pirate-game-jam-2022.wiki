@@ -12,7 +12,7 @@ Warlock(Etherial(?) No Name atm) - The " villain " of the game.
 Dog(No Name atm) - Earth element powers tied into a dog form. - can smell through colours?
 [Dog Design Link](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Canine-Dog-Character(No-Name))
 
-Rabbit - Air element tied into rabbit form - can hear through colours?
+Rabbit - Air element tied into rabbit form - can hear through colours? [Rabbit Design Link](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Rabbit-Hare-Character(No-Name))
 
 Dragon - Fire element tied into dragon form - can sense heat?
 
