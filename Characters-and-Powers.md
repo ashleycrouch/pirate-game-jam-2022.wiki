@@ -15,12 +15,13 @@ Etherial the Warlock - The " villain " of the game.
 
 
 ### Four ally NPCs
-Dog(No Name atm) - Earth element
+Dog(No Name atm) - ? element
 - perceives scent through colours
 [Dog Design Link](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Canine-Dog-Character(No-Name))
 
-Dragon - Fire element
-
+Pangolin - Earth Element
+- perceives touch through colours
+- can notice tremors / weaknesses
 
 Bat - Air element
 - perceives sound through colours
