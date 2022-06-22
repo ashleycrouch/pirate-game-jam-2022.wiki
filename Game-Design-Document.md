@@ -57,6 +57,12 @@ what means of communication are used
     1. What levels use it
     2. Connections to other areas
 # Characters
+- [ ] Player Character
+- [ ] Warlock
+- [ ] Dog
+- [ ] Snake
+- [ ] Hare
+
 ## For each character
 1. Back story
 2. Personality
