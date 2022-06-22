@@ -25,8 +25,6 @@ The player has signed a contract with a warlock in order to get power.
 
 ## Game Flow Summary – How does the player move through the game? Include both the interface and the game itself
 The player progresses through the game by seeking out a totem in each level before they can progress to the next level.
-The character controller will allow movement in cardinal directions with standard character controls (WASD & arrow keys).
-The player will be able to jump using the spacebar to overcome obstacles. 
 
 ## Look and Feel – What is the basic look and feel of the game? What is the visual style?
 [[Art Style]]
@@ -60,18 +58,46 @@ The physics in this game universe are unique to each dimension.
 
 
 ## Economy – What is the economy of the game? How does it work?
+In this game, the primary commodity of value is the inherent power every individual possesses. Unfortunately, this power lies dormant until it is awakened. This leads individuals to sign contracts in order to unlock the power, but trade their own away in the process.
+
 ## Character movement in the game
+The character controller will allow movement in cardinal directions with standard character controls (WASD & arrow keys).
+The player will be able to jump using the spacebar to overcome obstacles. 
+
 ## Objects – how to pick them up and move them
+The player is able to interact with objects by pressing the `x` key. 
+
 ## Actions, including whatever switches and buttons are used, interacting with objects, and what means of communication are used
+The player is able to interact with objects such as totems. There will be a UI modal that will inform the player when they are able to interact with an object.
+
 ## Combat – If there is combat or even conflict, how is this specifically modeled?
+There is no combat in the gameplay. Some conflict is revealed in cutscenes.
+
 ## Screen Flow -- How each screen is related to every other and a description of the purpose of each screen
+There is a single screen that is modeled by the camera and represents the perspective of the player character.
+
 ## Game Options - What are the options and how do they affect gameplay?
+The primary option the player must continue to choose is what to do with the totems after they find them. The player can choose to sacrifice the soul of characters for their power or will they relinquish their newfound powers to free the characters?  
+
 ## Replaying and saving
+Players will not be able to save their progress. There are however multiple endings which require the game to be replayed to find.
+
 ## Cheats and Easter Eggs
+No cheats or easter eggs are planned.
 
 # Story and Narrative
 ## Back story
+The player befriends a warlock who uses awesome powers to save them from an early demise. The player is enthused with the warlock's power and asks how he was able to perform magic. The warlock reveals that they have a totem that channels powers stored inside of it. The warlock offers the player a contract to unlock their own totem and be capable of magic. After signing the contract the player's soul is separated from their body and forged into a totem. In this process, the warlock collects the player's power stored inside as payment as per the contract. The player with a new, but now emptied, totem must find others to sign under contract in order to fill their totem.
+
 ## Plot elements
+1. Player Signs Contract with the warlock
+2. Player recruits a character for each of the four elements
+3. The warlock steals the player's totem
+4. Under the warlock's influence the player must seek out the character's totems
+5. Upon finding all of the totems the player is able to return to the warlock
+6. The player must contend with the warlock to gain their freedom back
+
+
 ## Game story progression
 ## Cut scenes -- descriptions include the actors, the setting, and the storyboard or script.
 
@@ -124,11 +150,13 @@ The training level gives the player the opportunity to learn and utilize all fou
 **Mouse & Keyboard Controls:**
 |Primary|Secondary|Action|
 |---|---|---|
+|❌| |Interact|
 |⎵| |Jump|
 |🔼|W|Move Forward|
 |⬅️|A|Move Left|
 |🔽|S|Move Back|
 |➡️|D|Move Right|
+
 
 ## Audio, music, sound effects
 ## Game Art – intended style
