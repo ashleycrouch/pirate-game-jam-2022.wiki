@@ -57,6 +57,7 @@ what means of communication are used
     1. What levels use it
     2. Connections to other areas
 # Characters
+## [[Characters and Powers]]
 - [ ] Player Character
 - [x] Warlock [[Warlock Image(Name unknown)]]
 - [x] Dog [[Canine Dog Character(No Name)]]
