@@ -10,3 +10,4 @@ Welcome to the pirate-game-jam-2022 wiki!
 - [[Story Base(Ideas)]]
 - [[Characters and Powers]]
 - [[Warlock Image(Name unknown)]]
+- [[Canine Dog Character(No Name)]]
