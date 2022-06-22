@@ -27,13 +27,26 @@ Here are some concept designs and inspiration for the environment.
 
 The Water zone is made up of a forest with streams of water flowing down from higher levels of land.
 Water Mood Board
+
 ![Water MoodBoard](https://user-images.githubusercontent.com/107633939/175115818-c70c536e-d227-4ebb-bf27-628559608e2a.png)
 
 The Air zone is made up of high Plateaus and rocky mountains, separating different areas into large plates of land at various heights.
 Air Mood Board
 
+![Wind MoodBoard](https://user-images.githubusercontent.com/107633939/175116540-7dce1c55-f692-4af4-8007-e93b3463057e.png)
+
+Concept Design
+![Water Design](https://user-images.githubusercontent.com/107633939/175116794-16ad08d9-1c8c-486a-9ccf-1d996d9532b3.png)
+
+
 The Earth zone will be set in a desert canyon filled with winding passages and a couple ruins.
-Earth Mood Board
+Earth Mood Boar
+
+![Earth MoodBoard](https://user-images.githubusercontent.com/107633939/175116560-881d1eb0-c2a9-40e5-b304-149afb9b6784.png)
+d
 
 The Fire zone will be set in a desolate forest with streams of lava flowing from the top of a mountain.
 Fire Mood Board
+
+![Fire MoodBoard](https://user-images.githubusercontent.com/107633939/175116583-00d32af0-d9e3-4785-a5d4-85cbd606cdf1.png)
+
