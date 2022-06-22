@@ -86,7 +86,7 @@ The physics in this game universe are unique to each dimension.
 - [ ] Player Character
 - [x] Warlock [[Warlock(Etherial)]]
 - [x] Dog [[Canine Dog Character(No Name)]]
-- [ ] Snake
+- [x] Snake [[Snake Serpent Character(No Name)]]
 - [x] Hare [[Rabbit Hare Character(No Name)]]
 - [x] Bat [[Bat Character(No Name Yet)]]
 - [x] Pangolin [[Pangolin Character(No Name Yet)]]
