@@ -12,7 +12,7 @@ Here's a mood board containing some games as inspiration that have a cartoony, l
 ![ArtStyles](https://user-images.githubusercontent.com/107633939/175112052-6e9ae083-c577-47ee-a423-b656caa6d9e5.png)
 
 games in mood board -
-Good morning drifter, The Legend of Zelda Wind Waker.
+Good morning drifter, The Legend of Zelda Wind Waker,
 Trover saves the universe, Untitled goose game
 
 
