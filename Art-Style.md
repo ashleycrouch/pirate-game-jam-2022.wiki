@@ -25,12 +25,15 @@ We have a dithering style to the shading of objects and using simple low poly sh
 The game is split into four zones that the player progress through. Each zone contains a totem and is themed after one of four elements, Water, Air, Earth and Fire.
 Here are some concept designs and inspiration for the environment.
 
+
 # Water
 The Water zone is made up of a forest with streams of water flowing down from higher levels of land.
 Water Mood Board
 
 ![Water MoodBoard](https://user-images.githubusercontent.com/107633939/175115818-c70c536e-d227-4ebb-bf27-628559608e2a.png)
 
+
+# Air
 The Air zone is made up of high Plateaus and rocky mountains, separating different areas into large plates of land at various heights.
 Air Mood Board
 
@@ -39,6 +42,7 @@ Air Mood Board
 Concept Design
 ![Water Design](https://user-images.githubusercontent.com/107633939/175116794-16ad08d9-1c8c-486a-9ccf-1d996d9532b3.png)
 
+
 # Earth
 The Earth zone will be set in a desert canyon filled with winding passages and a couple ruins.
 Earth Mood Board
@@ -46,10 +50,15 @@ Earth Mood Board
 ![Earth MoodBoard](https://user-images.githubusercontent.com/107633939/175116560-881d1eb0-c2a9-40e5-b304-149afb9b6784.png)
 
 Concept Design
+![Earth Design](https://user-images.githubusercontent.com/107633939/175117508-4e61fdef-ec2d-426f-835f-a5a4d14374cb.png)
+
 
 # Fire
 The Fire zone will be set in a desolate forest with streams of lava flowing from the top of a mountain.
 Fire Mood Board
 
 ![Fire MoodBoard](https://user-images.githubusercontent.com/107633939/175116583-00d32af0-d9e3-4785-a5d4-85cbd606cdf1.png)
+
+Concept Design
+![Fire Design](https://user-images.githubusercontent.com/107633939/175117556-e0d2609c-cfce-46ef-8d73-c932ec7dbf5b.png)
 
