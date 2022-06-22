@@ -120,6 +120,8 @@ The physics in this game universe are unique to each dimension.
 ## Control System – How does the game player control the game? What are the specific commands?
 ## Audio, music, sound effects
 ## Game Art – intended style
+[[Art Style]]
+
 ## Help System
 
 
