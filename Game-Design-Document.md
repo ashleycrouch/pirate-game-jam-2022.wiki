@@ -24,12 +24,14 @@ The player has signed a contract with a warlock in order to get power.
 
 ## Game Flow Summary – How does the player move through the game? Include both the interface and the game itself
 ## Look and Feel – What is the basic look and feel of the game? What is the visual style?
+
 # Gameplay
 ## Objectives – What are the objectives of the game?
 ## Game Progression
 ## Play Flow – How does the game flow for the game player
 ## Mission/challenge Structure
 ## Puzzle Structure
+
 # Mechanics
 ## Rules – What are the rules to the game, both implicit and explicit.
 ## Model of the game universe. Think of it as a simulation of a world, how do all the pieces interact?
@@ -37,18 +39,19 @@ The player has signed a contract with a warlock in order to get power.
 ## Economy – What is the economy of the game? How does it work?
 ## Character movement in the game
 ## Objects – how to pick them up and move them
-## Actions, including whatever switches and buttons are used, interacting with objects, and 
-what means of communication are used
+## Actions, including whatever switches and buttons are used, interacting with objects, and what means of communication are used
 ## Combat – If there is combat or even conflict, how is this specifically modeled?
 ## Screen Flow -- How each screen is related to every other and a description of the purpose of each screen
 ## Game Options - What are the options and how do they affect gameplay?
 ## Replaying and saving
 ## Cheats and Easter Eggs
+
 # Story and Narrative
 ## Back story
 ## Plot elements
 ## Game story progression
 ## Cut scenes -- descriptions include the actors, the setting, and the storyboard or script.
+
 # Game World
 ## General look and feel of the world
 ##  Areas
@@ -56,6 +59,7 @@ what means of communication are used
 2. How to relate to the rest of the world
     1. What levels use it
     2. Connections to other areas
+
 # Characters
 ## [[Characters and Powers]]
 - [ ] Player Character
@@ -74,6 +78,7 @@ what means of communication are used
 6. Relationship to other characters
 ## Artificial Intelligence Use in Opponent and Enemy
 ## Non-combat and Friendly Characters
+
 # Levels
 ## Training Level
 ## For each level
@@ -84,6 +89,7 @@ what means of communication are used
     1. Map
     2. Critical path that the player needs to take
     3. Important and incidental encounters
+
 # Interface
 ## Visual System
 1. HUD
