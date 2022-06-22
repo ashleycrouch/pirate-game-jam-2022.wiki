@@ -118,6 +118,14 @@ The physics in this game universe are unique to each dimension.
 2. Menus
 3. Camera mode
 ## Control System – How does the game player control the game? What are the specific commands?
+|Primary|Secondary|Action|
+|---|---|---|
+|⎵| |Jump|
+|🔼|W|Move Forward|
+|⬅️|A|Move Left|
+|🔽|S|Move Back|
+|➡️|D|Move Right|
+
 ## Audio, music, sound effects
 ## Game Art – intended style
 [[Art Style]]
