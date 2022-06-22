@@ -11,3 +11,14 @@ The colour palette for the characters and environment is 2 bit, black and white 
 Here's a mood board containing some games as inspiration that have a cartoony, low poly style. 
 ![ArtStyles](https://user-images.githubusercontent.com/107633939/175112052-6e9ae083-c577-47ee-a423-b656caa6d9e5.png)
 
+games in mood board -
+Good morning drifter, The Legend of Zelda Wind Waker
+Trover saves the universe, Untitled goose game
+
+
+We have a dithering style to the shading of objects and using simple low poly shapes work better in this style.
+![Shader style](https://user-images.githubusercontent.com/107633939/175114105-2b78e310-efde-4da6-ba8d-4497b6f71511.png)
+
+
+
+
