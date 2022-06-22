@@ -58,7 +58,7 @@ what means of communication are used
     2. Connections to other areas
 # Characters
 - [ ] Player Character
-- [ ] Warlock
+- [ ] Warlock [[Warlock Image(Name unknown)]]
 - [ ] Dog [[Canine Dog Character(No Name)]]
 - [ ] Snake
 - [ ] Hare
