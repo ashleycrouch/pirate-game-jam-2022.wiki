@@ -9,7 +9,7 @@ What will you lose to get what you want?
 >![KAPOW! Kat Games](https://cdn.discordapp.com/icons/984091007236845608/2dab67cd8c3809c7b3816e22e547ba15.webp?size=16) **`KAPOW! Kat Games`**
 
 ## Date of last update
->**`2022-06-21`**
+>**`2022-06-22`**
 
 # Game Overview
 ## Game Concept
