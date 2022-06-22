@@ -21,6 +21,7 @@ The player has signed a contract with a warlock in order to get power.
 ## Genre(s)
 - Browser Game
 - Puzzle Game
+- Narrative Game
 
 ## Game Flow Summary – How does the player move through the game? Include both the interface and the game itself
 The player progresses through the game by seeking out a totem in each level before they can progress to the next level.
@@ -28,6 +29,7 @@ The character controller will allow movement in cardinal directions with standar
 The player will be able to jump using the spacebar to overcome obstacles. 
 
 ## Look and Feel – What is the basic look and feel of the game? What is the visual style?
+[[Art Style]]
 
 # Gameplay
 ## Objectives – What are the objectives of the game?
@@ -102,6 +104,8 @@ The physics in this game universe are unique to each dimension.
 
 # Levels
 ## Training Level
+The training level gives the player the opportunity to learn and utilize all four powers in order to find totems.
+
 ## For each level
 1. Synopsis
 2. Required introductory material and how it is provided
