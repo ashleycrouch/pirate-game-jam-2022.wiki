@@ -82,15 +82,6 @@ The physics in this game universe are unique to each dimension.
     2. Connections to other areas
 
 # Characters
-## [[Characters and Powers]]
-- [ ] Player Character
-- [x] Warlock [[Warlock(Etherial)]]
-- [x] Dog [[Canine Dog Character(No Name)]]
-- [x] Snake [[Snake Serpent Character(No Name)]]
-- [x] Hare [[Rabbit Hare Character(No Name)]]
-- [x] Bat [[Bat Character(No Name Yet)]]
-- [x] Pangolin [[Pangolin Character(No Name Yet)]]
-
 ## For each character
 1. Back story
 2. Personality
@@ -98,8 +89,16 @@ The physics in this game universe are unique to each dimension.
 4. Abilities
 5. Relevance to the story
 6. Relationship to other characters
-## Artificial Intelligence Use in Opponent and Enemy
+
+## Opponent and/or Enemy
+- [ ] Warlock [[Warlock(Etherial)]]
+
 ## Non-combat and Friendly Characters
+- [ ] Dog [[Canine Dog Character(No Name)]]
+- [ ] Snake [[Snake Serpent Character(No Name)]]
+- [ ] Hare [[Rabbit Hare Character(No Name)]]
+- [ ] Bat [[Bat Character(No Name Yet)]]
+- [ ] Pangolin [[Pangolin Character(No Name Yet)]]
 
 # Levels
 ## Training Level
