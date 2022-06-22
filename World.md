@@ -18,6 +18,7 @@ Universal Assets -
 * Bushes, grass clump and other foliage
 * Rocks of varies shape and size
 * Streams, rivers, other bodies of water
+* Monument/Temple
 
 Zone Assets -
 
