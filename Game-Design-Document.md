@@ -58,10 +58,11 @@ what means of communication are used
     2. Connections to other areas
 # Characters
 - [ ] Player Character
-- [ ] Warlock [[Warlock Image(Name unknown)]]
-- [ ] Dog [[Canine Dog Character(No Name)]]
+- [x] Warlock [[Warlock Image(Name unknown)]]
+- [x] Dog [[Canine Dog Character(No Name)]]
 - [ ] Snake
-- [ ] Hare
+- [x] Hare [[Rabbit Hare Character(No Name)]]
+- [ ] TBD
 
 ## For each character
 1. Back story
