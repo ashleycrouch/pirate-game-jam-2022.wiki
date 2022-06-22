@@ -22,18 +22,18 @@ Universal Assets -
 Zone Assets -
 
 Water Zone -
-Grass clump
-Cliff wall
+* Grass clump
+* Cliff wall
 
 Earth Zone - 
-Sand dune
-Ruins
-Canyon cliff
+* Sand dune
+* Ruins
+* Canyon cliff
 
 Wind Zone -
-Plateau Platforms
+* Plateau Platforms
 
 Fire Zone -
-Burnt Trees
-Lava stream
-Mountainy rocks
+* Burnt Trees
+* Lava stream
+* Mountainy rocks
