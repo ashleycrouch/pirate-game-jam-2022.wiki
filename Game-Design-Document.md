@@ -59,7 +59,7 @@ what means of communication are used
 # Characters
 - [ ] Player Character
 - [ ] Warlock
-- [ ] Dog
+- [ ] Dog [[Canine Dog Character(No Name)]]
 - [ ] Snake
 - [ ] Hare
 
