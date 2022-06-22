@@ -88,7 +88,8 @@ The physics in this game universe are unique to each dimension.
 - [x] Dog [[Canine Dog Character(No Name)]]
 - [ ] Snake
 - [x] Hare [[Rabbit Hare Character(No Name)]]
-- [ ] TBD
+- [x] Bat [[Bat Character(No Name Yet)]]
+- [x] Pangolin [[Pangolin Character(No Name Yet)]]
 
 ## For each character
 1. Back story
