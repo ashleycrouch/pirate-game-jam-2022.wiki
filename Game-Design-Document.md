@@ -19,23 +19,44 @@ The player has signed a contract with a warlock in order to get power.
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4hEtlaOIO93qpuF_nHEBHNSwzIPAJpBOczA&usqp=CAU" width="100">
 
 ## Genre(s)
+- Browser Game
 - Puzzle Game
-- 
 
 ## Game Flow Summary – How does the player move through the game? Include both the interface and the game itself
+The player progresses through the game by seeking out a totem in each level before they can progress to the next level.
+The character controller will allow movement in cardinal directions with standard character controls (WASD & arrow keys).
+The player will be able to jump using the spacebar to overcome obstacles. 
+
 ## Look and Feel – What is the basic look and feel of the game? What is the visual style?
 
 # Gameplay
 ## Objectives – What are the objectives of the game?
+The player's aim is to use their powers to seek out a series of totems.
+
 ## Game Progression
+The player progresses through the game by finding the totem for their current level.
+
 ## Play Flow – How does the game flow for the game player
+The game flow will vary depending on the character's decisions throughout the game. 
+
 ## Mission/challenge Structure
+
+
 ## Puzzle Structure
 
 # Mechanics
 ## Rules – What are the rules to the game, both implicit and explicit.
+The game focuses on totems and the powers that they hold. These totems are a manifestation of their host's soul. As a result, in the wrong hands a totem provides the wielder control over the totem's host. 
+
 ## Model of the game universe. Think of it as a simulation of a world, how do all the pieces interact?
+
 ## Physics – How does the physical universe work?
+The physics in this game universe are unique to each dimension. 
+**Dimensions:**
+- Earth: Mirrors the physics on earth with a gravitational pull of ~9.8 m/s<sup>2</sup>
+- Ether: Gravity is lighter causing small objects to float and the player to fall slower. 
+
+
 ## Economy – What is the economy of the game? How does it work?
 ## Character movement in the game
 ## Objects – how to pick them up and move them
