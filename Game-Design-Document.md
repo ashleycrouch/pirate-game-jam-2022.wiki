@@ -16,14 +16,13 @@ What will you lose to get what you want?
 The player has signed a contract with a warlock in order to get power.
 
 ## Target Audience
-![E10+](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4hEtlaOIO93qpuF_nHEBHNSwzIPAJpBOczA&usqp=CAU)
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4hEtlaOIO93qpuF_nHEBHNSwzIPAJpBOczA&usqp=CAU" width="100">
 
 ## Genre(s)
 - Puzzle Game
 - 
 
-## Game Flow Summary – How does the player move through the game? Include both the
-interface and the game itself
+## Game Flow Summary – How does the player move through the game? Include both the interface and the game itself
 ## Look and Feel – What is the basic look and feel of the game? What is the visual style?
 # Gameplay
 ## Objectives – What are the objectives of the game?
@@ -33,8 +32,7 @@ interface and the game itself
 ## Puzzle Structure
 # Mechanics
 ## Rules – What are the rules to the game, both implicit and explicit.
-## Model of the game universe. Think of it as a simulation of a world, how do all the pieces 
-interact?
+## Model of the game universe. Think of it as a simulation of a world, how do all the pieces interact?
 ## Physics – How does the physical universe work?
 ## Economy – What is the economy of the game? How does it work?
 ## Character movement in the game
@@ -42,8 +40,7 @@ interact?
 ## Actions, including whatever switches and buttons are used, interacting with objects, and 
 what means of communication are used
 ## Combat – If there is combat or even conflict, how is this specifically modeled?
-## Screen Flow -- How each screen is related to every other and a description of the purpose 
-of each screen
+## Screen Flow -- How each screen is related to every other and a description of the purpose of each screen
 ## Game Options - What are the options and how do they affect gameplay?
 ## Replaying and saving
 ## Cheats and Easter Eggs
@@ -84,8 +81,7 @@ of each screen
 1. HUD
 2. Menus
 3. Camera mode
-## Control System – How does the game player control the game? What are the specific 
-commands?
+## Control System – How does the game player control the game? What are the specific commands?
 ## Audio, music, sound effects
 ## Game Art – intended style
 ## Help System
