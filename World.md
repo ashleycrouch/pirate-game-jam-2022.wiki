@@ -13,9 +13,9 @@ Below is a list of general assets currently needed to be made for the game envir
 
 
 Universal Assets -
-Trees
-Bushes and other foliage
-Rocks of varies shape and size
-Streams, rivers, other bodies of water
+* Trees
+* Bushes and other foliage
+* Rocks of varies shape and size
+* Streams, rivers, other bodies of water
 
 Zone Assets -
