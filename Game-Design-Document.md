@@ -121,6 +121,7 @@ The training level gives the player the opportunity to learn and utilize all fou
 2. Menus
 3. Camera mode
 ## Control System – How does the game player control the game? What are the specific commands?
+**Mouse & Keyboard Controls:**
 |Primary|Secondary|Action|
 |---|---|---|
 |⎵| |Jump|
