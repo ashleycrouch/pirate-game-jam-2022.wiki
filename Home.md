@@ -7,6 +7,7 @@ Welcome to the pirate-game-jam-2022 wiki!
 ## Map of Content
 - [[Game Design Document]]
 - [[Item References(Images only)]]
+- [[Totem(All images Info on the Key Item)]]
 - [[Story Base(Ideas)]]
 - [[Characters and Powers]]
 - [[Warlock(Etherial)]]
