@@ -27,7 +27,7 @@ The player has signed a contract with a warlock in order to get power.
 The player progresses through the game by seeking out a totem in each level before they can progress to the next level.
 
 ## Look and Feel – What is the basic look and feel of the game? What is the visual style?
-[[Art Style]]
+[Art Style](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Art-Style)
 
 # Gameplay
 ## Objectives – What are the objectives of the game?
@@ -119,14 +119,14 @@ The player befriends a warlock who uses awesome powers to save them from an earl
 6. Relationship to other characters
 
 ## Opponent and/or Enemy
-- [ ] Warlock [[Warlock(Etherial)]]
+- [ ] Warlock [Warlock(Etherial)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Warlock(Etherial))
 
 ## Non-combat and Friendly Characters
-- [ ] Dog [[Canine Dog Character(No Name)]]
-- [ ] Snake [[Snake Serpent Character(No Name)]]
-- [ ] Hare [[Rabbit Hare Character(No Name)]]
-- [ ] Bat [[Bat Character(No Name Yet)]]
-- [ ] Pangolin [[Pangolin Character(No Name Yet)]]
+- [ ] Dog [Canine Dog Character(No Name)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Canine-Dog-Character(No-Name))
+- [ ] Snake [Snake Serpent Character(No Name)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Snake-Serpent-Character(No-Name))
+- [ ] Hare [Rabbit Hare Character(No Name)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Rabbit-Hare-Character(No-Name))
+- [ ] Bat [Bat Character(No Name Yet)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Bat-Character(No-Name-Yet))
+- [ ] Pangolin [Pangolin Character(No Name Yet)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Pangolin-Character(No-Name-Yet))
 
 # Levels
 ## Training Level
@@ -160,7 +160,7 @@ The training level gives the player the opportunity to learn and utilize all fou
 
 ## Audio, music, sound effects
 ## Game Art – intended style
-[[Art Style]]
+[Art Style](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Art-Style)
 
 ## Help System
 
