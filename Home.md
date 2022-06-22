@@ -8,3 +8,4 @@ Welcome to the pirate-game-jam-2022 wiki!
 - [[Game Design Document]]
 - [[Item References(Images only)]]
 - [[Story Base(Ideas)]]
+- [[Characters and Powers]]
