@@ -1,0 +1,1 @@
+General Art Style
