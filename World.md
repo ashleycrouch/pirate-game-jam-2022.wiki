@@ -19,3 +19,20 @@ Universal Assets -
 * Streams, rivers, other bodies of water
 
 Zone Assets -
+
+Water Zone -
+Grass clump
+Cliff wall
+
+Earth Zone - 
+Sand dune
+Ruins
+Canyon cliff
+
+Wind Zone -
+Plateau Platforms
+
+Fire Zone -
+Burnt Trees
+Lava stream
+Mountainy rocks
