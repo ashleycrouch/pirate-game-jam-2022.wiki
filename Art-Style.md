@@ -63,7 +63,7 @@ Concept Design
 ![Fire Design](https://user-images.githubusercontent.com/107633939/175117556-e0d2609c-cfce-46ef-8d73-c932ec7dbf5b.png)
 
 ## Temple Concept
-Potential Temple/monument Designs, intended to be seen in the background and give the player a general sense of direction of where they need head to. These Points of Interest can also be a location that contains the totems the player needs to collect.
+Potential Temple/monument Designs, intended to be seen in the background and give the player a general sense of direction of where they need head to. These Points of Interest can also be used as a location that contains the totems the player needs to collect.
 
 Mood Board
 ![Monument MoodBoard](https://user-images.githubusercontent.com/107633939/175118538-b1a86229-dfda-44d5-88ba-70ffd2e79208.png)
