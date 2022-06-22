@@ -1,15 +1,23 @@
 # Title Page
 ## Game Name
+TBD
+
 ## Tag Line
+What will you lose to get what you want?
+
 ## Team 
 >![KAPOW! Kat Games](https://cdn.discordapp.com/icons/984091007236845608/2dab67cd8c3809c7b3816e22e547ba15.webp?size=16) **`KAPOW! Kat Games`**
 
 ## Date of last update
->**`2022-06-17`**
+>**`2022-06-21`**
 
 # Game Overview
 ## Game Concept
+The player has signed a contract with a warlock in order to get power.
+
 ## Target Audience
+![E10+](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4hEtlaOIO93qpuF_nHEBHNSwzIPAJpBOczA&usqp=CAU)
+
 ## Genre(s)
 - Puzzle Game
 - 
