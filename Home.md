@@ -9,3 +9,4 @@ Welcome to the pirate-game-jam-2022 wiki!
 - [[Item References(Images only)]]
 - [[Story Base(Ideas)]]
 - [[Characters and Powers]]
+- [[Warlock Image(Name unknown)]]
