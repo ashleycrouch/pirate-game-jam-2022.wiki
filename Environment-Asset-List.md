@@ -19,7 +19,7 @@ can use previous rock assets to make new ones
 
 
 # Zone Specific Assets
-Assets more specific to each zone.
+Assets needed in each zone.
 
 ## Water Zone
 * Grassy Platforms
