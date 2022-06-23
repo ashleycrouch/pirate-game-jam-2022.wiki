@@ -23,8 +23,8 @@ Pangolin - Earth Element
 - perceives touch through colours
 - can notice tremors / weaknesses
 
-Bat - Air element
-- perceives sound through colours
+Rabbit - Air element
+- ability to jump really far (on jump pads)
 
 Snake - Water element 
 - perceives taste through colours
