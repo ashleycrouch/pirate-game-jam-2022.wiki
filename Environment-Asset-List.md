@@ -7,7 +7,7 @@ Non specific assets can be used and switched out where needed
 * 1-3+ Large Rocks
 * 1-3  small rocks
 * 1-2 Pile of small scattered rocks
-
+can use previous rock assets to make new ones
 
 ### Foliage
 
