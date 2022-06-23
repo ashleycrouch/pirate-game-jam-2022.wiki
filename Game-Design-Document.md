@@ -99,7 +99,10 @@ The player befriends a warlock who uses awesome powers to save them from an earl
 
 
 ## Game story progression
+The progression is linear as the player hunts for each of the other characters' totems.
+
 ## Cut scenes -- descriptions include the actors, the setting, and the storyboard or script.
+The first cutscene cover plot elements 1-4 and includes the warlock and the player with flashbacks to the other characters. The Second cutscene covers plot elements 5+ and includes the warlock, the player, and the remaining characters.
 
 # Game World
 ## General look and feel of the world
@@ -159,11 +162,13 @@ The training level gives the player the opportunity to learn and utilize all fou
 
 
 ## Audio, music, sound effects
+The sounds of the game are chip tunes for SFX. Each level has a matching audio loop.
+
 ## Game Art – intended style
 [Art Style](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Art-Style)
 
 ## Help System
-
+NA No help system is planned
 
 
 
