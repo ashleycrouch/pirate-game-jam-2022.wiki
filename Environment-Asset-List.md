@@ -70,6 +70,6 @@ Assets needed in each zone.
 
 
 ## Potential Obstacles?
-Brambles
-Fallen tree
-Rubble
+* Brambles
+* Fallen tree
+* Rubble
