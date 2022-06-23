@@ -37,7 +37,7 @@ Assets needed in each zone.
 * 1-3 Sandy Platform (or just use sand dunes)
 * Rocky Platform
 
-### Ruins
+### Ruins?
 * Stone pillar
 * Old Wall
 * Old Buildings
@@ -52,7 +52,7 @@ Assets needed in each zone.
 * Cliffs (Grassy)
 * Tall rock formations
 
-### Ruins
+### Ruins?
 * 1-3 Temple ruins
 * Stone Stair
 
