@@ -31,7 +31,7 @@ Assets needed in each zone.
 
 
 ## Earth Zone
-
+sand, earthy?
 * 1-2 Sand dune
 * Cliffs (Sandy)
 * 1-3 Sandy Platform (or just use sand dunes)
