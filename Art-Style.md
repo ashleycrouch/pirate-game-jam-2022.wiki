@@ -32,7 +32,8 @@ The Water zone is made up of a forest with streams of water flowing down from hi
 Water Mood Board
 
 ![Water MoodBoard](https://user-images.githubusercontent.com/107633939/175115818-c70c536e-d227-4ebb-bf27-628559608e2a.png)
-
+Concept Design
+![Water Design](https://user-images.githubusercontent.com/107633939/175116794-16ad08d9-1c8c-486a-9ccf-1d996d9532b3.png)
 
 ## Air
 The Air zone is made up of high Plateaus and rocky mountains, separating different areas into large plates of land at various heights.
@@ -41,7 +42,8 @@ Air Mood Board
 ![Wind MoodBoard](https://user-images.githubusercontent.com/107633939/175116540-7dce1c55-f692-4af4-8007-e93b3463057e.png)
 
 Concept Design
-![Water Design](https://user-images.githubusercontent.com/107633939/175116794-16ad08d9-1c8c-486a-9ccf-1d996d9532b3.png)
+![Air Design](https://user-images.githubusercontent.com/107633939/175363106-76d7b1b8-df83-4084-aaf2-a2b90d05f1a2.png)
+
 
 
 ## Earth
