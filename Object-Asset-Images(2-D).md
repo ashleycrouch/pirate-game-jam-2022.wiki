@@ -7,3 +7,6 @@
 
 # Rocks
 ![](https://cdn.discordapp.com/attachments/989932259287109702/989956991919214642/bigrocks-objects.png) ![](https://cdn.discordapp.com/attachments/989932259287109702/989956966979870740/medsmallrocks-objects.png) ![](https://cdn.discordapp.com/attachments/989932259287109702/989956937368096798/smallrocks-objects.png)
+
+# Bushes
+![](https://cdn.discordapp.com/attachments/989932259287109702/989971879177650236/bushes-objects.png)
