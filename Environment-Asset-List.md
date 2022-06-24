@@ -4,15 +4,14 @@ Non specific assets can be used and switched out where needed
 - [ ] 1-3 Grassy Platforms
 - [ ] 1-3 Cliffs (grassy, Sandy, Molten)
 
-- [ ] 1-3+ Large Rocks
-- [ ] 1-3  small rocks
-- [ ] 1-2 Pile of small scattered rocks
-can use previous rock assets to make new ones
+- [ ] 1-3+ Large Rocks(2-D Art Complete)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#rocks)
+- [ ] 1-3  small rocks(2-D Art Complete)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#rocks)
+- [ ] 1-2 Pile of small scattered rocks (can use previous rock assets to make new ones)(2-D Art Complete)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#rocks)
 
 ### Foliage
 
-- [ ] 1-3 varying Trees
-- [ ] Burnt Tree
+- [ ] 1-3 varying Trees(2-D Art Complete)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#trees)
+- [ ] Burnt Tree(2-D Art Complete)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#trees)
 - [ ] 1-3 different Bushes
 - [ ] Grass clump
 - [ ] Pile of leaves
@@ -38,10 +37,10 @@ sand, earthy?
 - [ ] Rocky Platform
 
 ### Ruins
-- [ ] Stone pillar
+- [ ] Stone pillar(2-D Art Done, two variants)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#pillarsregularbroken)
 - [ ] Old Wall
 - [ ] Old Buildings
-- [ ] Odd Rock Pillar
+- [ ] Odd Rock Pillar(2-D Art Done, two variants)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#pillarsregularbroken)
 - [ ] Earth Monument/Temple
 
 
