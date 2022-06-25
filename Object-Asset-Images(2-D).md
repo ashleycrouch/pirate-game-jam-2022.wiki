@@ -16,3 +16,7 @@
 
 # Bushes
 ![](https://cdn.discordapp.com/attachments/989932259287109702/989971879177650236/bushes-objects.png)
+
+# Misc. Foliage
+### Grass Clumps
+![](https://cdn.discordapp.com/attachments/989932259287109702/990336928413024266/3clumpsograss-objects.png)
