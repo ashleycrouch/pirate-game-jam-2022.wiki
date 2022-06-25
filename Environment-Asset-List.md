@@ -49,7 +49,7 @@ sand, earthy?
 - [ ] 1-3 Plateau Platforms
 - [ ] Grassy Platforms
 - [ ] Cliffs (Grassy)
-- [ ] Tall rock formations
+- [ ] Tall rock formations(2-D art done, two variants)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#tall-rock-formations)
 
 ### Ruins
 - [ ] 1-3 Temple ruins
@@ -70,5 +70,5 @@ sand, earthy?
 
 ## Potential Obstacles?
 - [ ] Brambles
-- [ ] Fallen tree
+- [ ] Fallen tree(2-D Art Done)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#fallen-tree)
 - [ ] Rubble
