@@ -13,7 +13,7 @@ Non specific assets can be used and switched out where needed
 - [ ] 1-3 varying Trees(2-D Art Complete)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#trees)
 - [ ] Burnt Tree(2-D Art Complete)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#trees)
 - [ ] 1-3 different Bushes(2-D Art Complete)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#bushes)
-- [ ] Grass clump
+- [ ] Grass clump(2-D Art Complete, 3 variants)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#grass-clumps)
 - [ ] Pile of leaves
 
 
