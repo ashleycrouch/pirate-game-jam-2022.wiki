@@ -4,7 +4,7 @@
 
 ### Turnaround View(Plus how colors would work on said item)
 
-![](https://cdn.discordapp.com/attachments/405154449254907904/989228748366831616/totem-view-sheetcolors.png)
+![](https://cdn.discordapp.com/attachments/405154449254907904/989228748366831616/totem-view-sheetcolors.png)![](https://cdn.discordapp.com/attachments/405154449254907904/990313035384123493/totem-view-top-down.png) <-- Top-Down View
 
 * The wings are the white(or color chosen to replace white) for the item.
 * The main body is light grey(or color chosen to replace light grey) for the item.
