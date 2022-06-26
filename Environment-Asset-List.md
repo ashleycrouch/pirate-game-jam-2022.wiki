@@ -41,7 +41,7 @@ sand, earthy?
 - [ ] Old Wall
 - [ ] Old Buildings
 - [ ] Odd Rock Pillar(2-D Art Done, two variants)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#pillarsregularbroken)
-- [ ] Earth Monument/Temple
+- [ ] Earth Monument/Temple(2-D Art Done)[(x)](https://github.com/ashleycrouch/pirate-game-jam-2022/wiki/Object-Asset-Images(2-D)#earth-temple)
 
 
 ## Air Zone
