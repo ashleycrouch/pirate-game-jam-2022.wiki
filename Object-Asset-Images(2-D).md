@@ -20,3 +20,7 @@
 # Misc. Foliage
 ### Grass Clumps
 ![](https://cdn.discordapp.com/attachments/989932259287109702/990336928413024266/3clumpsograss-objects.png)
+
+# Temples
+### Earth Temple
+![](https://cdn.discordapp.com/attachments/989932259287109702/990655041599860736/earthtemple-objects.png)
