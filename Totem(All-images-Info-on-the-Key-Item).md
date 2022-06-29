@@ -1,5 +1,9 @@
 ## Confirmed Design
 
+### lil pixel of totem
+
+![](https://cdn.discordapp.com/attachments/456554151376322562/991713586554605648/pixel-totem.png)
+
 ![](https://media.discordapp.net/attachments/405154449254907904/987192463456370738/funkyliltotem.png)
 
 ### Turnaround View(Plus how colors would work on said item)
